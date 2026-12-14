@@ -67,6 +67,7 @@ This is an [awesome list](https://github.com/sindresorhus/awesome) of resources 
 * [Exploit-DB](https://www.exploit-db.com/) – a public archive of historical and modern software exploits for security researchers
 * [ICHI — Internet Cyber Health Index](https://ichi.global) – a free, source-transparent daily barometer of internet cyber-health, aggregating news and telemetry feeds with direct evidence links
 * [Orca AI Incident Archive](https://github.com/Continuum-AI-Corp/Orca-AI-Incident-Archive) – an open database of AI agent security events (incidents, vulnerabilities, research), each linked to its public sources
+* [QuorumProof 2026 MSP Vendor-Failure & Proof Index](https://quorumproof.com/index-2026/) – open JSON security benchmark tracking 510 MSP/RMM CISA KEVs, 18,340 official breach filings, 2,500 SMB DMARC audits, and 275 RFC 9116 security.txt probes
 
 ## Offline, paper-based materials (e.g., cards)
 
