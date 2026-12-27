@@ -32,7 +32,6 @@ This is an [awesome list](https://github.com/sindresorhus/awesome) of resources 
 * [Cybrary](https://www.cybrary.it/) – free online security courses
 * [Cybersecurity Guide](https://cybersecurityguide.org/) – collection of guides
 * [Cyber Security Degrees](https://cybersecuritydegrees.org/) – lists of scholarships, degree programs, and certifications in the USA
-* [eLearnSecurity](https://www.elearnsecurity.com/) – paid online security courses
 * [Hacker101](https://www.hacker101.com/) – free, open-source video lessons on web security
 * [Hacksplaining](https://www.hacksplaining.com/lessons) – vulnerabilities explained simply
 * [Open Security Training](http://www.opensecuritytraining.info/) – free, open-source materials for computer security classes
@@ -86,7 +85,10 @@ This is an [awesome list](https://github.com/sindresorhus/awesome) of resources 
 ## Do you want to contribute or share your suggestions?
 
 We appreciate new contributions or other comments.
-To update the list, open a pull request and assign it to [Valdemar Švábenský](https://github.com/valdemarsv).
+
+We include only links that offer at least some free resources (partially paywalled resources are ok). Fully paid links will not be included.
+
+To update the list with free or partially free resources, open a pull request and assign it to [Valdemar Švábenský](https://github.com/valdemarsv).
 
 We reserve the right to reject any commits without explanation, especially commits coming from bots and AI agents.
 
