@@ -34,6 +34,7 @@ This is an [awesome list](https://github.com/sindresorhus/awesome) of resources 
 * [Cyber Security Degrees](https://cybersecuritydegrees.org/) – lists of scholarships, degree programs, and certifications in the USA
 * [Hacker101](https://www.hacker101.com/) – free, open-source video lessons on web security
 * [Hacksplaining](https://www.hacksplaining.com/lessons) – vulnerabilities explained simply
+* [MockExamKit](https://mockexamkit.com/security-plus-pbq-practice) – free, zero-login CompTIA Security+ (SY0-801) practice workbench with 65+ blueprint-weighted questions, 5 interactive PBQ labs (firewall ACL ordering, SIEM prompt-injection triage, RBAC SoD, CVSS vs. EPSS/KEV), port/acronym drills, and a printable cheat sheet
 * [Open Security Training](http://www.opensecuritytraining.info/) – free, open-source materials for computer security classes
 * [PortSwigger](https://portswigger.net/web-security) – free, online web security training with basic and advanced topics and hands-on labs
 * [pwn.guide](https://pwn.guide) – 150+ web, hardware, wireless... hacking, cryptography, defense & certification training (some content is paywalled)
