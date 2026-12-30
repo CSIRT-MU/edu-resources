@@ -19,6 +19,7 @@ This is an [awesome list](https://github.com/sindresorhus/awesome) of resources 
 * [Hack This Site](https://www.hackthissite.org/) – training ground for hackers including a community forum
 * [Hacker Test](http://www.hackertest.net/) – challenges to practice JavaScript, PHP, HTML and graphic thinking
 * [LabEx Cybersecurity Labs](https://labex.io/learn/cybersecurity) – penetration testing, ethical hacking, network security, web vulnerabilities, and digital forensics with real-world scenarios
+* [OnlySecurity Challenges](https://onlysecurity.com/challenges/) – free challenges on RFID, locks, sub-GHz radio, hardware, and industrial networks, solved offline from downloaded files
 * [Root Me](https://www.root-me.org) – challenges to practice hacking skills
 * [Secure Code Warrior](https://portal.securecodewarrior.com/#/intro-splash) – security learning resources and challenges
 * [SOC Home Lab](https://szzxli.github.io/soc-home-lab/web/?ref=gh-csirtmu) – free MIT-licensed blue-team labs on synthetic data: CISA KEV hunt packs, a CloudTrail IOC analyzer with an in-browser demo, phishing analysis, and ELF binary triage
